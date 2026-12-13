@@ -1,0 +1,16 @@
+ID,Module,Scenario,Steps,Expected Result,Priority,Type,Technique
+TC01,Login,Login with valid credentials,"Open site; sign up and log in with valid credentials",Welcome account label is visible,High,Smoke,
+TC02,Login,Login with wrong password,"Enter a missing or wrong account password; click Login",Wrong password alert is shown,High,Regression,Equivalence partitioning
+TC03,Login,Login with empty username,"Leave username empty; enter password; click Login",Please fill out Username and Password alert is shown,Medium,Regression,Boundary value analysis
+TC04,Products,Products are listed,"Open the store",At least nine products are visible,Medium,Regression,
+TC05,Products,Phone category lists products,"Open Phones category",One or more phone products are visible,Medium,Regression,
+TC06,Products,Laptop category lists products,"Open Laptops category",One or more laptop products are visible,Medium,Regression,
+TC07,Cart,Add item to cart,"Open Samsung galaxy s6; click Add to cart",Product added confirmation is shown,High,Smoke,
+TC08,Cart,Remove item from cart,"Add Samsung galaxy s6; open cart; delete item",Cart item is removed,Medium,Regression,
+TC09,Checkout,Complete checkout with valid details,"Add item; open cart; place order; enter details; purchase",Thank you for your purchase message is shown,High,Smoke,
+TC10,Checkout,Checkout with empty name,"Add item; place order; leave name empty; purchase",Fill out required fields alert is shown,Medium,Regression,Boundary value analysis
+TC11,Checkout,Checkout with empty country,"Add item; place order; leave country empty; purchase",Fill out required fields alert is shown,Medium,Regression,Boundary value analysis
+TC12,Checkout,Checkout with empty card,"Add item; place order; leave card empty; purchase",Fill out required fields alert is shown,Medium,Regression,Boundary value analysis
+TC13,API,Create booking,"POST /booking with valid body",Status 200 and a bookingid is returned,High,Smoke,
+TC14,API,Update booking without token,"PUT /booking/{id} without auth",Status 403,High,Regression,
+TC15,API,Get a booking that does not exist,"GET /booking/99999999",Status 404,Medium,Regression,Equivalence partitioning

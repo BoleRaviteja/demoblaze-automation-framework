@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS qa_results;
+USE qa_results;
+
+CREATE TABLE IF NOT EXISTS test_results (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    test_name VARCHAR(255) NOT NULL,
+    outcome VARCHAR(20) NOT NULL,
+    duration FLOAT,
+    run_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
