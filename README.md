@@ -1,12 +1,12 @@
-# Web and API Test Automation Framework
+# DemoBlaze Web and API Test Automation Framework
 
-Automated UI and API tests in Python using Playwright and Pytest.
+Python Playwright and Pytest automation framework for DemoBlaze web UI and Restful Booker API testing, including Page Object Model, HTML reports, smoke/regression suites, and MySQL result storage.
 
 - **UI under test:** https://www.demoblaze.com (login, products, cart, checkout)
 - **API under test:** https://restful-booker.herokuapp.com (create, read, update, delete bookings)
 
 ## What is covered
-- 16 test cases in `docs/test_cases.csv` (written with boundary value analysis and equivalence partitioning)
+- Test cases in `docs/test_cases.csv`
 - UI tests with the Page Object pattern, fixtures and parametrization
 - API tests: status codes, response data, authentication token, negative cases
 - Test results saved to MySQL, with SQL queries in `sql/queries.sql`
